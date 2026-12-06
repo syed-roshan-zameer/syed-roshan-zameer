@@ -1,3 +1,4 @@
+![GitHub Banner](./file_0000000005e48211bc1ca286a210e22e.png)
 Hi, I'm Syed Roshan Zameer 👋
 
 🎓 Computer Science Engineering Student
