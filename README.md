@@ -38,3 +38,14 @@ Connect With Me
 ![Python](https://img.shields.io/badge/Python-Beginner-blue)
 ![C](https://img.shields.io/badge/C-Programming-blue)
 ![GitHub](https://img.shields.io/badge/GitHub-Profile-black)
+Currently Learning
+
+- Python 
+- Problem Solving
+- Programming Logic
+
+Future Interests
+
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Data Science
