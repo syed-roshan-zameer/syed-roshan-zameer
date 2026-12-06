@@ -31,3 +31,9 @@ To become a skilled Software Engineer and build useful real-world applications.
 Connect With Me
 
 - LinkedIn: 
+
+💻 Tech Stack
+
+"Python" (https://img.shields.io/badge/Python-Beginner-blue)
+"C" (https://img.shields.io/badge/C-Programming-blue)
+"GitHub" (https://img.shields.io/badge/GitHub-Profile-black)
