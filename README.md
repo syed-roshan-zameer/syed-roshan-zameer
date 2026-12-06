@@ -66,3 +66,8 @@ A collection of Python practice programs covering fundamentals, conditional stat
 - Teamwork
 - Communication
 - Time Management
+
+## Education
+- B.Tech in Computer Science and Engineering (2nd Year)
+- Aditya College of Engineering Madanapalle
+- Expected Graduation: 2029
