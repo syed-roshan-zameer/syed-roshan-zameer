@@ -49,3 +49,9 @@ Future Interests
 - Artificial Intelligence (AI)
 - Machine Learning (ML)
 - Data Science
+
+## Python Practice Repository
+
+A collection of Python practice programs covering fundamentals, conditional statements, loops, functions, and lists.
+
+[View Repository](https://github.com/syed-roshan-zameer/python- practice)
