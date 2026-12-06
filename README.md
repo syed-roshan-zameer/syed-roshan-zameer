@@ -54,4 +54,4 @@ Future Interests
 
 A collection of Python practice programs covering fundamentals, conditional statements, loops, functions, and lists.
 
-[View Repository](https://github.com/syed-roshan-zameer/python- practice)
+[View Repository](https://github.com/syed-roshan-zameer/python-practice)
