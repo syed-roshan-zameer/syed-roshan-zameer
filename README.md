@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I'm Syed Roshan Zameer 👋
 
-<!--
-**syed-roshan-zameer/syed-roshan-zameer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
+💻 Aspiring Software Engineer
+🐍 Learning Python and improving problem-solving skills.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently pursuing B.Tech in Computer Science and Engineering.
+- Interested in Software Development and Full Stack Development.
+- Learning Python, programming fundamentals and Data Structures & Algorithms.
+- Building practical projects to improve my development skills.
+- Always eager to learn new technologies.
+
+Technical Skills
+
+- Python
+- C Programming
+- GitHub
+
+Currently Learning
+
+- Python Programming
+- Data Structures and Algorithms
+- Software Development
+
+Goals
+
+To become a skilled Software Engineer and build useful real-world applications.
+
+Connect With Me
+
+- LinkedIn: 
